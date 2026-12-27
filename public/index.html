@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open Water — Ocean simulator for Mac</title>
+<meta name="description" content="Sail 18 vessels on your Mac. Walk the decks, follow live weather and take on a storm of your own making. Watch the trailer and download the signed Mac beta.">
+<meta name="theme-color" content="#0c293d">
+<meta property="og:title" content="Open Water — Ocean simulator for Mac">
+<meta property="og:description" content="From a wooden dinghy to a towering container ship. Pick a vessel and set the sea in motion.">
+<meta property="og:image" content="https://openwater.loteq.com/media/share.jpg">
+<meta property="og:url" content="https://openwater.loteq.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://openwater.loteq.com/">
+<link rel="icon" href="sail.svg" type="image/svg+xml">
+<link rel="stylesheet" href="sea.css">
+<script defer src="sea.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="boat" viewBox="0 0 48 48"><path fill="currentColor" d="M26 2Q21 17 4 32Q15 26 26 29ZM29 10Q34 24 44 33L29 29Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M2 36Q12 30 24 35.5T46 35M7 41Q15 37 24 41T41 41"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="20" stroke-dasharray="1 4.236"/><path d="M32 1v11m0 40v11M1 32h11m40 0h11M11 11l5 5m32 32 5 5M11 53l5-5m32-32 5-5M32 11l5 21-5 21-5-21Z"/><path fill="currentColor" d="M32 11v21h-5ZM32 32h5l-5 21Z"/></symbol>
+</svg>
+<header class="hero" id="top" aria-label="Open Water screenshots" aria-roledescription="carousel">
+<div class="scene" id="scene"><img src="media/pipit.webp" srcset="media/pipit-sm.webp 1480w, media/pipit.webp 3840w" sizes="(max-width:700px) 1150px, 155vw" fetchpriority="high" alt="Pipit, an orange-sailed dinghy climbing a breaking wave"></div>
+<div class="shade"></div>
+<nav class="wrap"><a class="brand" href="#top"><svg aria-hidden="true"><use href="#boat"/></svg>Open Water</a>
+<a class="navlink" href="#fleet">The fleet</a><a class="navlink guide" href="Guide.html">Field guide <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<a class="navbtn" href="#install">Get the beta <svg aria-hidden="true"><use href="#arrow"/></svg></a></nav>
+<div class="intro wrap">
+<p class="eyebrow">Ocean simulator for Mac</p>
+<h1>Open <i>Water</i></h1>
+<p class="sub">Take the helm of 18 vessels. Sail in live weather, walk the decks, or turn a gentle swell into a storm.</p>
+<div class="actions"><a class="primary" href="https://github.com/bbloteq-glitch/open-water-mac/releases/download/v2.0-beta.27/Open-Water-2.0-Beta-27.dmg"><svg aria-hidden="true"><use href="#download"/></svg>Download for Mac</a>
+<button class="play" id="play" aria-haspopup="dialog"><span class="circle"><svg viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" stroke="none" d="M5 3v12l10-6Z"/></svg></span>Watch trailer <span class="time">0:28</span></button></div>
+<p class="spec">Beta 2.0 <span>·</span> Apple silicon <span>·</span> macOS 14+ <span>·</span> 478 MB</p>
+</div>
+<div class="viewline wrap">
+<div class="controls"><button class="round prev" aria-label="Previous scene" id="previous"><svg><use href="#arrow"/></svg></button><button class="round" aria-label="Next scene" id="next"><svg><use href="#arrow"/></svg></button>
+<span class="counter"><span id="index">01</span><span class="line"></span>04</span></div>
+<div class="caption" aria-live="polite" aria-atomic="true"><div><strong id="vessel">Pipit</strong><span id="sea">Indian Ocean</span></div><svg aria-hidden="true"><use href="#compass"/></svg></div>
+</div>
+</header>
+<main>
+<section id="fleet" class="wrap block">
+<div class="section-title"><div><p class="eyebrow">18 vessels</p><h2>The fleet</h2></div>
+<div class="controls"><button class="round prev" id="fleetPrev" aria-label="Previous vessels"><svg><use href="#arrow"/></svg></button><button class="round" id="fleetNext" aria-label="Next vessels"><svg><use href="#arrow"/></svg></button></div></div>
+<div id="ships" aria-label="Vessels" aria-live="polite"></div>
+<div class="catalog"><button id="all" aria-expanded="false" aria-controls="ships">View all 18 vessels</button></div>
+</section>
+<section class="life" id="aboard"><div class="wrap split">
+<div class="look"><img id="detailImage" loading="lazy" src="media/Night.webp" alt="Warm lamps on the bridge of Windward at night"></div>
+<div><p class="eyebrow">On board</p><h2>Life at sea</h2>
+<details open name="tour"><summary>Walk the decks</summary><p>Leave the helm and step out into the wind. Follow the stairs below deck, settle into a chair or look for dolphins through binoculars.</p></details>
+<details name="tour"><summary>Change the weather</summary><p>Follow local wind and waves in 11 locations, from Alaska to the Strait of Malacca. Take over the controls and watch a squall roll across the bow.</p></details>
+<details name="tour"><summary>Follow a real ship</summary><p>Pick a cargo vessel on the Live Ships globe and sail in the conditions around its reported position. Positions and weather can be delayed.</p></details>
+</div></div></section>
+<section id="install"><div class="wrap"><p class="eyebrow">Open Water &nbsp; / &nbsp; Beta 2.0 · Build 27</p>
+<h2>Ready to sail?</h2>
+<p>For Apple silicon Macs running macOS 14 or later.</p>
+<a class="primary" href="https://github.com/bbloteq-glitch/open-water-mac/releases/download/v2.0-beta.27/Open-Water-2.0-Beta-27.dmg"><svg aria-hidden="true"><use href="#download"/></svg>Download for Mac</a>
+<p class="spec">Signed and notarized <span>·</span> DMG <span>·</span> 478 MB <span>·</span> <a href="SHA256.txt">SHA-256</a></p>
+<p class="how">Open the disk image and drag Open Water into Applications. Eject the disk, launch the app and choose First Voyage from Help.</p></div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><svg aria-hidden="true"><use href="#boat"/></svg>Open Water</a><a href="Guide.html">Field guide</a><a href="Guide.html#privacy">Privacy &amp; credits</a><a href="Open-Water-Buildings-ODbL.zip">Building data · ODbL</a><a href="https://loteq.com">Loteq ↗</a></div>
+<div class="wrap caution">For simulation only. Never use for navigation. Storms may include bright flashes of lightning.</div></footer>
+<dialog id="cinema" aria-label="Open Water trailer"><button class="close round" aria-label="Close trailer"><svg><use href="#x"/></svg></button>
+<video controls muted playsinline preload="none" poster="media/share.jpg" src="media/trailer.mp4" aria-label="Silent footage of sailing, the Arctic, a yacht interior and a storm from the bridge"></video></dialog>
+<dialog id="info" aria-labelledby="shipName"><button class="close round" aria-label="Close vessel"><svg><use href="#x"/></svg></button>
+<img id="shipPic" alt=""><div class="infoText"><p class="eyebrow" id="kind"></p><h2 id="shipName"></h2><p id="description"></p>
+<div class="controls"><button class="round prev" id="infoPrev" aria-label="Previous vessel"><svg><use href="#arrow"/></svg></button><button class="round" id="infoNext" aria-label="Next vessel"><svg><use href="#arrow"/></svg></button></div></div></dialog>
+</body></html>
