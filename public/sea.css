@@ -65,3 +65,12 @@ h1{font-size:clamp(58px,16.1vw,98px);margin-block:.22em .24em}.intro .sub{font-s
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 @media(max-width:345px){.brand{gap:4px;font-size:18px}nav{font-size:12px}.primary{padding:0 11px;gap:5px}.play{gap:5px}.circle{width:28px;height:28px}.actions{gap:10px}.spec{font-size:11px}}
 @media(min-aspect-ratio:2/1) and (min-width:1200px){.hero{min-height:49vw}.scene img{width:140%}}
+
+#gallery h2{margin: .32em 0 .22em}#gallery h2+p{max-width:48em}
+.prints{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 1.6vw;margin-top:34px}
+.prints a{cursor:zoom-in}.prints img{height:auto;border-radius:6px;background:var(--ink)}.prints span{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin-top:12px;font:22px/1.2 var(--serif)}
+.prints small{font:13px/1.6 system-ui;color:#425b69;font-variant-numeric:tabular-nums}.prints a:hover small{text-decoration:underline}
+.cabins{margin-bottom:clamp(58px,7vw,115px)}.sea-views{grid-template-columns:repeat(2,minmax(0,1fr))}.sea-views a:first-child{grid-column:1/-1}
+.manual{width:min(88%,680px);margin:7vh auto 14vh;line-height:1.65;font-size:18px}.manual a{text-decoration:underline;text-underline-offset:4px}.manual h1{font-size:clamp(50px,8vw,90px);margin:.2em 0}.manual h2{font-size:38px;margin:1.5em 0 .4em;scroll-margin-top:25px}.manual p{margin:1em 0}.manual code{overflow-wrap:anywhere;font-size:15px}.manual .eyebrow,#gallery .eyebrow{color:#316374}.manual .eyebrow{margin-top:5em}
+@media(max-width:900px){.prints{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px}.actions{flex-wrap:wrap}}
+@media(max-width:600px){.prints{grid-template-columns:1fr}.prints span{font-size:20px}.manual{font-size:16px}}
