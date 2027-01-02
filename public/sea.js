@@ -66,7 +66,9 @@ document.querySelectorAll('dialog').forEach(dialog=>{
   dialog.querySelector('.close').onclick=()=>dialog.close();
   dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
 });
-const film=document.querySelector('video');
+const film=id('cinema').querySelector('video');
+const videos=[...document.querySelectorAll('.films video'),film];
+for (const video of videos) video.addEventListener('play',()=>{for(const other of videos) if(other!==video) other.pause();});
 id('play').onclick=()=>{
   id('cinema').showModal();
   if(film.ended)film.currentTime=0;
